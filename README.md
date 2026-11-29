@@ -1,4 +1,4 @@
-# study-vitest-testing-pyramid
+# vitest-testing-pyramid
 
 > A comprehensive testing laboratory and pedagogical monorepo deconstructing unit, integration, asynchronous, mock, and headless DOM testing using Vitest and Jest.
 
@@ -8,12 +8,12 @@
 
 ## 📌 Architecture & Overview
 
-`Vitest-testing` is structured as a progressive curriculum and benchmarking suite designed to master modern automated testing methodologies in the JavaScript and TypeScript ecosystems. Built during the initial emergence of Vite-native testing, it contrasts legacy Jest paradigms with Vitest's instant HMR-driven test execution.
+`vitest-testing-pyramid` is structured as a progressive curriculum and benchmarking suite designed to master modern automated testing methodologies in the JavaScript and TypeScript ecosystems. Built during the initial emergence of Vite-native testing, it contrasts legacy Jest paradigms with Vitest's instant HMR-driven test execution.
 
 The codebase is partitioned into 7 modular testing laboratories that isolate specific levels of the automated testing pyramid:
 
 ```
-Vitest-testing/
+vitest-testing-pyramid/
 ├── 03_testing-basics              # Unit test mechanics, AAA pattern, input validation
 │   ├── basic-testing-frontend     # Browser vanilla JS calculation testing
 │   ├── basic-testing-nodejs       # CommonJS Node runtime unit testing
